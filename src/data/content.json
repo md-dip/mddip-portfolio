@@ -1,0 +1,450 @@
+{
+  "profile": {
+    "name": "Md. Dip",
+    "role": "Full Stack Software Engineer",
+    "status": "Open to full stack roles in Dhaka",
+    "email": "mddip.dev@gmail.com",
+    "location": "Khilkhet, Dhaka",
+    "company": "Source Expert",
+    "studied": "BSc CSE, IUBAT",
+    "github": "https://github.com/md-dip",
+    "linkedin": "https://www.linkedin.com/in/mddip/",
+    "headline_words": [
+      "products,",
+      "platforms,",
+      "AI solutions,",
+      "results,"
+    ],
+    "about": [
+      "I'm a full stack software engineer based in Dhaka. I turn ideas into working web products, from the first conversation about what's needed to a live service that people can use.",
+      "I build fast frontends with the latest technologies, reliable backends with Laravel and Node.js, and well-structured databases behind them. I also bring AI into real products, from computer vision to smart assistants. Whatever I build, I want it to be simple to use and dependable for the business that runs it."
+    ]
+  },
+  "deployments": [
+    {
+      "name": "HealthFlow",
+      "subtitle": "Hospital management platform",
+      "stack": "Next.js · Supabase",
+      "status": "In use at hospitals",
+      "status_kind": "live",
+      "category": "web",
+      "details": "Built the CMS and Super Admin modules in a 7-member team. Now used in hospitals across Bangladesh.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://healthflowbd.com/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Imtiaz-Ahmed-Niloy/healthflow-next"
+        }
+      ],
+      "sort": 1
+    },
+    {
+      "name": "BillboardBD",
+      "subtitle": "Billboard booking marketplace",
+      "stack": "Laravel · React · PostgreSQL",
+      "status": "Live",
+      "status_kind": "live",
+      "category": "web",
+      "details": "Admin, owner and client roles, a Leaflet map search with radius and price filters, SSLCommerz payments and a RAG-based AI assistant.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "http://103.36.103.47:9098/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/md-dip/BillBoardBD"
+        }
+      ],
+      "sort": 2
+    },
+    {
+      "name": "chhatnidhekrahs.edu.bd",
+      "subtitle": "Government school website",
+      "stack": "React · Supabase · Cloudflare",
+      "status": "Live",
+      "status_kind": "live",
+      "category": "web",
+      "details": "From requirements to production. Registered the .edu.bd domain through BTCL and set up DNS and hosting on Cloudflare.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://www.chhatnidhekrahs.edu.bd/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/md-dip/cdhs"
+        }
+      ],
+      "sort": 3
+    },
+    {
+      "name": "SafePani",
+      "subtitle": "NGO water-safety platform",
+      "stack": "React",
+      "status": "Shipped",
+      "status_kind": "live",
+      "category": "web",
+      "details": "Developed the React frontend in Agile sprints with a team Git workflow.",
+      "links": [],
+      "sort": 4
+    },
+    {
+      "name": "Histopathology AI",
+      "subtitle": "Cancer tissue classifier web app",
+      "stack": "PyTorch · EfficientNet · GNN",
+      "status": "Deployed",
+      "status_kind": "live",
+      "category": "ai",
+      "details": "Hybrid EfficientNet-B4 and GNN (GAT + GCN) with attention-gated fusion, 97% accuracy. Paper under review at a Q1 journal.",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/md-dip/Prostate-Histopathology-Classification"
+        }
+      ],
+      "sort": 5
+    },
+    {
+      "name": "Aerial detection study",
+      "subtitle": "Drone human and vehicle detection",
+      "stack": "YOLO · sliced inference",
+      "status": "IEEE paper",
+      "status_kind": "internal",
+      "category": "ai",
+      "details": "Studied how input resolution and sliced inference affect YOLO on small objects in drone footage. Presented at IEEE iCONNECT 2026.",
+      "links": [],
+      "sort": 6
+    },
+    {
+      "name": "OCPP charger simulator",
+      "subtitle": "EV charging R&D",
+      "stack": "OCPP · SteVe",
+      "status": "Internal",
+      "status_kind": "internal",
+      "category": "rnd",
+      "details": "A simulated EV charger that streams charging sessions to a SteVe OCPP server, for testing without hardware.",
+      "links": [],
+      "sort": 7
+    },
+    {
+      "name": "Bike repair booking",
+      "subtitle": "Customer and shop apps, admin panel",
+      "stack": "Requirement analysis lead",
+      "status": "In progress",
+      "status_kind": "wip",
+      "category": "web",
+      "details": "Leading requirement analysis for customer and repair-shop mobile apps plus an admin web panel.",
+      "links": [],
+      "sort": 8
+    }
+  ],
+  "experiences": [
+    {
+      "icon": "brief",
+      "type": "Professional",
+      "period": "Sep 2026 – Present",
+      "title": "Full Stack Software Engineer",
+      "org": "Source Expert",
+      "location": "Dhaka, Bangladesh · On-site",
+      "summary": "Building and deploying full stack web platforms for client products across healthcare, non-profit and business operations.",
+      "bullets": [
+        "Develop full stack web applications with Laravel, React, Next.js and Supabase for client and in-house products.",
+        "Build admin panels, content management and role-based access for multi-user platforms.",
+        "Deploy and maintain applications on Linux servers with Nginx, Docker and Cloudflare.",
+        "Lead requirement analysis with clients and turn their needs into clear features and delivery plans.",
+        "Research and prototype new technologies and integrations for upcoming products."
+      ],
+      "links": [],
+      "sort": 1
+    },
+    {
+      "icon": "code",
+      "type": "Internship",
+      "period": "Jun 2026 – Sep 2026",
+      "title": "Software Engineer Intern",
+      "org": "Source Expert",
+      "location": "Dhaka, Bangladesh · On-site",
+      "summary": "Contributed to client web projects as part of an Agile product team.",
+      "bullets": [
+        "Developed responsive React interfaces for client-facing web platforms.",
+        "Worked in Agile/Scrum sprints with Jira, pull requests and code reviews.",
+        "Applied SOLID principles and clean coding practices across team projects."
+      ],
+      "links": [],
+      "sort": 2
+    },
+    {
+      "icon": "sign",
+      "type": "Practicum",
+      "period": "2026",
+      "title": "BSc Practicum: BillboardBD, Billboard Booking Platform",
+      "org": "Department of CSE, IUBAT",
+      "location": "Dhaka, Bangladesh",
+      "summary": "A full stack marketplace that connects billboard owners with advertisers across Bangladesh.",
+      "bullets": [
+        "Built the platform with Laravel, React, Vite and PostgreSQL, with separate admin, owner and client roles.",
+        "Created an interactive map search with location radius, type, size and price filters.",
+        "Integrated SSLCommerz online payments and a RAG-based AI assistant to help clients find billboards.",
+        "Deployed the platform on a Linux demo server."
+      ],
+      "links": [
+        {
+          "label": "Demo",
+          "url": "http://103.36.103.47:9098/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/md-dip/BillBoardBD"
+        }
+      ],
+      "sort": 3
+    },
+    {
+      "icon": "scroll",
+      "type": "Thesis",
+      "period": "2025 – 2026",
+      "title": "BSc Thesis: Graph-Enhanced CNN with Attention-Gated Fusion for Prostate Cancer Histopathology Classification",
+      "org": "Department of CSE, IUBAT",
+      "location": "Dhaka, Bangladesh",
+      "summary": "Thesis research on classifying prostate cancer from histopathology tissue images.",
+      "bullets": [
+        "Developed a hybrid deep learning model that combines EfficientNet-B4 features with graph neural networks (GAT + GCN).",
+        "Designed an attention-gated fusion module to merge CNN and graph features.",
+        "Deployed a web app for real-time tissue image classification. The manuscript is under review at a Q1 journal."
+      ],
+      "links": [],
+      "sort": 4
+    },
+    {
+      "icon": "board",
+      "type": "Teaching",
+      "period": "2023 – 2024",
+      "title": "Academic Mentor",
+      "org": "Department of CSE, IUBAT",
+      "location": "Dhaka, Bangladesh",
+      "summary": "Mentored junior undergraduate students in core computer science courses.",
+      "bullets": [
+        "Selected based on course grades to teach extra classes for junior students.",
+        "Guided students on programming fundamentals, problem solving and exam preparation."
+      ],
+      "links": [],
+      "sort": 5
+    }
+  ],
+  "education": [
+    {
+      "degree": "BSc in Computer Science and Engineering",
+      "institution": "International University of Business Agriculture and Technology (IUBAT), Dhaka",
+      "period": "Sep 2026",
+      "sort": 1
+    },
+    {
+      "degree": "HSC (Science)",
+      "institution": "Santaher Govt College",
+      "period": "2021",
+      "sort": 2
+    },
+    {
+      "degree": "SSC (Science)",
+      "institution": "Adamdighi IPJ Pilot High School",
+      "period": "2019",
+      "sort": 3
+    }
+  ],
+  "projects": [
+    {
+      "art": "health",
+      "screenshot": "/healthflow.webp",
+      "name": "HealthFlow",
+      "badge": null,
+      "kind": "Hospital management platform",
+      "tags": [
+        "Next.js",
+        "TypeScript",
+        "Supabase"
+      ],
+      "description": "Used in hospitals across Bangladesh. I built the CMS and Super Admin modules in a 7-member team and worked across the stack.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://healthflowbd.com/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/Imtiaz-Ahmed-Niloy/healthflow-next"
+        }
+      ],
+      "sort": 1
+    },
+    {
+      "art": "board",
+      "screenshot": "/billboardbd.webp",
+      "name": "BillboardBD",
+      "badge": "BSc Practicum",
+      "kind": "Billboard booking marketplace",
+      "tags": [
+        "Laravel",
+        "React",
+        "PostgreSQL",
+        "SSLCommerz"
+      ],
+      "description": "Billboard booking for Bangladesh with admin, owner and client roles, a map search with radius and price filters, online payments and a RAG-based AI assistant.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "http://103.36.103.47:9098/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/md-dip/BillBoardBD"
+        }
+      ],
+      "sort": 2
+    },
+    {
+      "art": "school",
+      "screenshot": "/cdhs.webp",
+      "name": "Chhatni Dhekra HS",
+      "badge": null,
+      "kind": "Government school website",
+      "tags": [
+        "React",
+        "Supabase",
+        "Cloudflare"
+      ],
+      "description": "Built from requirements to production. I registered the .edu.bd domain through BTCL and set up DNS and hosting on Cloudflare.",
+      "links": [
+        {
+          "label": "Demo",
+          "url": "https://www.chhatnidhekrahs.edu.bd/"
+        },
+        {
+          "label": "Code",
+          "url": "https://github.com/md-dip/cdhs"
+        }
+      ],
+      "sort": 3
+    },
+    {
+      "art": "cells",
+      "screenshot": null,
+      "name": "Histopathology AI",
+      "badge": "BSc Thesis",
+      "kind": "Cancer tissue classifier",
+      "tags": [
+        "PyTorch",
+        "EfficientNet-B4",
+        "GNN"
+      ],
+      "description": "A hybrid CNN and graph neural network with attention-gated fusion, 97% accuracy, served through a real-time web app.",
+      "links": [
+        {
+          "label": "Code",
+          "url": "https://github.com/md-dip/Prostate-Histopathology-Classification"
+        }
+      ],
+      "sort": 4
+    },
+    {
+      "art": "ev",
+      "screenshot": null,
+      "name": "OCPP Simulator",
+      "badge": null,
+      "kind": "EV charging R&D",
+      "tags": [
+        "OCPP",
+        "SteVe"
+      ],
+      "description": "A simulated EV charger that streams charging sessions to a SteVe server, so the team can test without real hardware.",
+      "links": [],
+      "sort": 5
+    },
+    {
+      "art": "water",
+      "screenshot": null,
+      "name": "SafePani",
+      "badge": null,
+      "kind": "NGO water-safety platform",
+      "tags": [
+        "React",
+        "JavaScript"
+      ],
+      "description": "The React frontend for an NGO platform that helps communities check and report water safety.",
+      "links": [],
+      "sort": 6
+    }
+  ],
+  "papers": [
+    {
+      "venue": "Q1 journal, under review",
+      "title": "Graph-Enhanced CNN with Attention-Gated Fusion for Prostate Cancer Histopathology Classification",
+      "summary": "Biomedical Signal Processing and Control. A hybrid EfficientNet-B4 and GNN (GAT + GCN) model reaching 97% accuracy, with a web app for real-time classification.",
+      "pending": true,
+      "sort": 1
+    },
+    {
+      "venue": "IEEE iCONNECT 2026",
+      "title": "An Empirical Study of Input Resolution and Sliced Inference for Aerial Human and Vehicle Detection",
+      "summary": "How input size and sliced inference change YOLO's ability to find small humans and vehicles in drone footage. Accepted and presented.",
+      "pending": false,
+      "sort": 2
+    }
+  ],
+  "skill_groups": [
+    {
+      "title": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "Vite",
+        "Tailwind CSS"
+      ],
+      "sort": 1
+    },
+    {
+      "title": "Backend",
+      "items": [
+        "Laravel",
+        "PHP",
+        "Node.js",
+        "REST APIs",
+        "PostgreSQL",
+        "MySQL",
+        "Supabase",
+        "Firebase"
+      ],
+      "sort": 2
+    },
+    {
+      "title": "DevOps",
+      "items": [
+        "Linux and Nginx",
+        "Docker",
+        "Cloudflare",
+        "Vercel",
+        "Netlify",
+        "Railway",
+        "Git and GitHub"
+      ],
+      "sort": 3
+    },
+    {
+      "title": "AI and ML",
+      "items": [
+        "Python",
+        "PyTorch",
+        "CNN and GNN",
+        "YOLO",
+        "Mamba",
+        "RAG pipelines"
+      ],
+      "sort": 4
+    }
+  ]
+}
