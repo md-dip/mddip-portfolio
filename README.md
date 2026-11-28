@@ -55,11 +55,11 @@ If you prefer editing `src/data/content.json` instead, run `npm run seed:sql` an
 ```bash
 npm install -g firebase-tools
 firebase login
-firebase use mddip                          # project id "mddip" gives https://mddip.web.app
+firebase use mddip-portfolio                # project already created; deploys to the md-dip site
 # if you use a different id, change it in .firebaserc
 npm run deploy                             # builds, then deploys dist/ to Hosting
 ```
 
-Your site will be live at `https://mddip.web.app`.
+Your site will be live at `https://md-dip.web.app`.
 
 Note: Vite bakes the `VITE_*` values into the build, so keep `.env` filled in on the machine you deploy from.
