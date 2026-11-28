@@ -92,5 +92,7 @@ begin
     execute format('alter table public.%I enable row level security', t);
     execute format('drop policy if exists "Public read" on public.%I', t);
     execute format('create policy "Public read" on public.%I for select to anon, authenticated using (true)', t);
+    -- Expose the table to the Data API as read-only (needed when "auto grant" is off)
+    execute format('grant select on public.%I to anon, authenticated', t);
   end loop;
 end $$;
